@@ -4,7 +4,7 @@
 
 <br/>
 
-Frontend developer dari Indonesia. Sedang belajar JavaScript dan Flutter.
+Developer dari Indonesia. Sedang belajar JavaScript dan Rust.
 
 <br/>
 
@@ -25,7 +25,7 @@ Frontend developer dari Indonesia. Sedang belajar JavaScript dan Flutter.
 <table>
   <tr>
     <td width="50%" valign="top" align="left">
-      <a href="https://github.com/gilngns/KeluhApp"><img src="./assets/projects/keluhapp-logo.svg" width="100%" alt="KeluhApp"/></a>
+      <a href="https://github.com/gilngns/KeluhApp"><img src="./assets/projects/keluhapp-cover.svg" width="100%" alt="KeluhApp"/></a>
       <p>Aplikasi curhat berbasis suara: ceritakan keluhanmu 30–45 detik, lalu Nuvo (AI) membalas dengan sudut pandang baru dan langkah kecil berikutnya.</p>
       <a href="https://github.com/gilngns/KeluhApp"><b>Lihat repo →</b></a>
     </td>
