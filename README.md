@@ -22,10 +22,10 @@ Frontend developer dari Indonesia. Sedang belajar JavaScript dan Flutter.
 
 <div align="center">
 
-<a href="https://github.com/azbytex/cherry-update"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=azbytex&repo=cherry-update&description_lines_count=2&bg_color=0a0a0a&title_color=fafafa&text_color=a3a3a3&icon_color=fafafa&border_color=1f1f1f&border_radius=12" alt="cherry-update"/></a>
-<a href="https://github.com/azbytex/Fotokan-PhotoBooth-Online"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=azbytex&repo=Fotokan-PhotoBooth-Online&description_lines_count=2&bg_color=0a0a0a&title_color=fafafa&text_color=a3a3a3&icon_color=fafafa&border_color=1f1f1f&border_radius=12" alt="Fotokan-PhotoBooth-Online"/></a>
-<a href="https://github.com/azbytex/project-xvoid"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=azbytex&repo=project-xvoid&description_lines_count=2&bg_color=0a0a0a&title_color=fafafa&text_color=a3a3a3&icon_color=fafafa&border_color=1f1f1f&border_radius=12" alt="project-xvoid"/></a>
-<a href="https://github.com/azbytex/vision_app"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=azbytex&repo=vision_app&description_lines_count=2&bg_color=0a0a0a&title_color=fafafa&text_color=a3a3a3&icon_color=fafafa&border_color=1f1f1f&border_radius=12" alt="vision_app"/></a>
+<a href="https://github.com/azbytex/cherry-update"><img width="48%" align="top" src="https://github-readme-stats.vercel.app/api/pin/?username=azbytex&repo=cherry-update&description_lines_count=2&bg_color=0a0a0a&title_color=fafafa&text_color=a3a3a3&icon_color=fafafa&border_color=1f1f1f&border_radius=12" alt="cherry-update"/></a>
+<a href="https://github.com/azbytex/Fotokan-PhotoBooth-Online"><img width="48%" align="top" src="https://github-readme-stats.vercel.app/api/pin/?username=azbytex&repo=Fotokan-PhotoBooth-Online&description_lines_count=2&bg_color=0a0a0a&title_color=fafafa&text_color=a3a3a3&icon_color=fafafa&border_color=1f1f1f&border_radius=12" alt="Fotokan-PhotoBooth-Online"/></a>
+<a href="https://github.com/azbytex/project-xvoid"><img width="48%" align="top" src="https://github-readme-stats.vercel.app/api/pin/?username=azbytex&repo=project-xvoid&description_lines_count=2&bg_color=0a0a0a&title_color=fafafa&text_color=a3a3a3&icon_color=fafafa&border_color=1f1f1f&border_radius=12" alt="project-xvoid"/></a>
+<a href="https://github.com/azbytex/vision_app"><img width="48%" align="top" src="https://github-readme-stats.vercel.app/api/pin/?username=azbytex&repo=vision_app&description_lines_count=2&bg_color=0a0a0a&title_color=fafafa&text_color=a3a3a3&icon_color=fafafa&border_color=1f1f1f&border_radius=12" alt="vision_app"/></a>
 
 </div>
 
@@ -33,12 +33,20 @@ Frontend developer dari Indonesia. Sedang belajar JavaScript dan Flutter.
 
 ### Stats
 
+<!--
+  Kartu di bawah ini dibuat oleh GitHub Actions (.github/workflows/profile-cards.yml)
+  dan disimpan sebagai SVG di repo ini, jadi tidak bergantung pada server publik.
+  Jalankan workflow sekali secara manual dulu supaya file-nya muncul.
+-->
+
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=azbytex&show_icons=true&card_width=450&hide=issues&line_height=24&ring_color=fafafa&bg_color=0a0a0a&title_color=fafafa&text_color=a3a3a3&icon_color=fafafa&border_color=1f1f1f&border_radius=12" alt="GitHub stats"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=azbytex&layout=compact&langs_count=6&card_width=450&bg_color=0a0a0a&title_color=fafafa&text_color=a3a3a3&icon_color=fafafa&border_color=1f1f1f&border_radius=12" alt="Top languages"/>
+<img width="48%" align="top" src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub stats"/>
+<img width="48%" align="top" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Top languages"/>
 
-<img width="98%" src="https://github-readme-streak-stats.herokuapp.com/?user=azbytex&card_width=900&card_height=195&background=0a0a0a&border=1f1f1f&stroke=262626&ring=fafafa&fire=fafafa&currStreakNum=fafafa&sideNums=fafafa&currStreakLabel=fafafa&sideLabels=a3a3a3&dates=737373&border_radius=12" alt="Streak"/>
+<br/>
+
+<img width="97%" src="https://streak-stats.demolab.com/?user=azbytex&background=0a0a0a&border=1f1f1f&stroke=262626&ring=fafafa&fire=fafafa&currStreakNum=fafafa&sideNums=fafafa&currStreakLabel=fafafa&sideLabels=a3a3a3&dates=737373&border_radius=12" alt="GitHub streak"/>
 
 </div>
 
@@ -46,8 +54,14 @@ Frontend developer dari Indonesia. Sedang belajar JavaScript dan Flutter.
 
 ### Contributions
 
+<!-- Snake dibuat oleh .github/workflows/snake.yml dan disimpan di branch "output". -->
+
 <div align="center">
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=azbytex&bg_color=0a0a0a&color=a3a3a3&title_color=fafafa&line=fafafa&point=fafafa&area=true&area_color=fafafa&hide_border=false&radius=12&custom_title=Contribution%20Graph" alt="Contribution graph"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/azbytex/azbytex/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/azbytex/azbytex/output/github-snake.svg"/>
+  <img width="97%" alt="Contribution snake" src="https://raw.githubusercontent.com/azbytex/azbytex/output/github-snake-dark.svg"/>
+</picture>
 
 </div>
