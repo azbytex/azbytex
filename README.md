@@ -18,32 +18,45 @@ Frontend developer dari Indonesia. Sedang belajar JavaScript dan Flutter.
 
 <br/>
 
-### Projects
+### Featured
 
 <div align="center">
 
 <table>
   <tr>
     <td width="50%" valign="top" align="left">
-      <h4><a href="https://github.com/gilngns/KeluhApp">KeluhApp</a></h4>
-      <p>Aplikasi curhat berbasis suara. Ceritakan keluhanmu 30–45 detik, lalu Nuvo (AI) membalas dengan sudut pandang baru dan langkah kecil berikutnya.</p>
+      <h3><a href="https://github.com/gilngns/KeluhApp">KeluhApp</a></h3>
+      <p><b>Cerita aja, Nuvo dengerin.</b> Aplikasi curhat berbasis suara: ceritakan keluhanmu 30–45 detik, lalu Nuvo (AI) membalas dengan sudut pandang baru dan langkah kecil berikutnya.</p>
       <code>PWA</code> <code>Voice AI</code>
+      <p><a href="https://github.com/gilngns/KeluhApp">Lihat repo →</a></p>
     </td>
     <td width="50%" valign="top" align="left">
-      <h4><a href="https://github.com/azbytex/slonest_frontend">Slonest</a></h4>
-      <p>PWA dua layar untuk ibu dan anak usia 6–12 tahun. Mengajak anak rehat dari layar dan menjelajahi dunia nyata.</p>
+      <h3><a href="https://github.com/azbytex/slonest_frontend">Slonest</a></h3>
+      <p><b>Layar rehat, dunia nyata menanti.</b> PWA dua layar untuk ibu dan anak usia 6–12 tahun yang mengajak anak rehat dari layar dan menjelajahi dunia nyata.</p>
       <code>PWA</code> <code>Socket.IO</code> <code>YOLOv8n</code>
+      <p><a href="https://github.com/azbytex/slonest_frontend">Lihat repo →</a></p>
     </td>
   </tr>
+</table>
+
+</div>
+
+<br/>
+
+### Project lainnya
+
+<div align="center">
+
+<table>
   <tr>
     <td width="50%" valign="top" align="left">
-      <h4><a href="https://github.com/azbytex/Fotokan-PhotoBooth-Online">Fotokan Photobooth Online</a></h4>
-      <p>Photobooth online: foto sendiri atau bareng teman dari perangkat berbeda, lalu unduh hasilnya sebagai photo strip.</p>
+      <b><a href="https://github.com/azbytex/Fotokan-PhotoBooth-Online">Fotokan Photobooth Online</a></b><br/>
+      Photobooth online: foto sendiri atau bareng teman dari perangkat berbeda, lalu unduh sebagai photo strip.<br/>
       <code>TypeScript</code>
     </td>
     <td width="50%" valign="top" align="left">
-      <h4><a href="https://github.com/azbytex/project-xvoid">project-xvoid</a></h4>
-      <p>Web hub resmi dan platform pusat untuk ekosistem X-Void.</p>
+      <b><a href="https://github.com/azbytex/project-xvoid">project-xvoid</a></b><br/>
+      Web hub resmi dan platform pusat untuk ekosistem X-Void.<br/>
       <code>Python</code>
     </td>
   </tr>
