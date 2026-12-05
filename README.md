@@ -25,11 +25,11 @@ Developer dari Indonesia. Sedang belajar JavaScript dan Rust.
 <table>
   <tr>
     <td width="50%" valign="top" align="left">
-      <a href="https://github.com/gilngns/KeluhApp"><img src="./assets/projects/keluhapp-card.svg" width="100%" alt="KeluhApp"/></a>
+      <a href="https://github.com/gilngns/KeluhApp"><img src="./assets/projects/keluhapp-live.svg" width="100%" alt="KeluhApp"/></a>
       <p>Aplikasi curhat berbasis suara: ceritakan keluhanmu 30–45 detik, lalu Nuvo (AI) membalas dengan sudut pandang baru dan langkah kecil berikutnya.</p>
     </td>
     <td width="50%" valign="top" align="left">
-      <a href="https://github.com/azbytex/slonest_frontend"><img src="./assets/projects/slonest-card.svg" width="100%" alt="Slonest"/></a>
+      <a href="https://github.com/azbytex/slonest_frontend"><img src="./assets/projects/slonest-live.svg" width="100%" alt="Slonest"/></a>
       <p>PWA dua layar untuk ibu dan anak usia 6–12 tahun yang mengajak anak rehat dari layar dan menjelajahi dunia nyata.</p>
     </td>
   </tr>
@@ -50,11 +50,11 @@ Developer dari Indonesia. Sedang belajar JavaScript dan Rust.
 <table>
   <tr>
     <td width="50%" valign="top" align="left">
-      <a href="https://github.com/azbytex/Fotokan-PhotoBooth-Online"><img src="./assets/projects/fotokan-card.svg" width="100%" alt="Fotokan Photobooth Online"/></a>
+      <a href="https://github.com/azbytex/Fotokan-PhotoBooth-Online"><img src="./assets/projects/fotokan-live.svg" width="100%" alt="Fotokan Photobooth Online"/></a>
       <p>Photobooth online: foto sendiri atau bareng teman dari perangkat berbeda, lalu unduh sebagai photo strip.</p>
     </td>
     <td width="50%" valign="top" align="left">
-      <a href="https://github.com/azbytex/project-xvoid"><img src="./assets/projects/project-xvoid-card.svg" width="100%" alt="project-xvoid"/></a>
+      <a href="https://github.com/azbytex/project-xvoid"><img src="./assets/projects/project-xvoid-live.svg" width="100%" alt="project-xvoid"/></a>
       <p>Web hub resmi dan platform pusat untuk ekosistem X-Void.</p>
     </td>
   </tr>
