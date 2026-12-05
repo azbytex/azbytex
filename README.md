@@ -48,12 +48,12 @@ Developer dari Indonesia. Sedang belajar JavaScript dan Rust.
 <table>
   <tr>
     <td width="50%" valign="top" align="left">
-      <a href="https://github.com/azbytex/Fotokan-PhotoBooth-Online"><img src="./assets/projects/fotokan-logo.svg" width="100%" alt="Fotokan Photobooth Online"/></a>
+      <a href="https://github.com/azbytex/Fotokan-PhotoBooth-Online"><img src="./assets/projects/fotokan-cover.svg" width="100%" alt="Fotokan Photobooth Online"/></a>
       <p>Photobooth online: foto sendiri atau bareng teman dari perangkat berbeda, lalu unduh sebagai photo strip.</p>
       <a href="https://github.com/azbytex/Fotokan-PhotoBooth-Online"><b>Lihat repo →</b></a>
     </td>
     <td width="50%" valign="top" align="left">
-      <a href="https://github.com/azbytex/project-xvoid"><img src="./assets/projects/project-xvoid-logo.svg" width="100%" alt="project-xvoid"/></a>
+      <a href="https://github.com/azbytex/project-xvoid"><img src="./assets/projects/project-xvoid-cover.svg" width="100%" alt="project-xvoid"/></a>
       <p>Web hub resmi dan platform pusat untuk ekosistem X-Void.</p>
       <a href="https://github.com/azbytex/project-xvoid"><b>Lihat repo →</b></a>
     </td>
