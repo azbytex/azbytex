@@ -8,7 +8,7 @@ Developer dari Indonesia. Sedang belajar JavaScript dan Rust.
 
 <br/>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,flutter,dart,php,laravel,git,figma&theme=dark" alt="Tech stack"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,rust,flutter,dart,php,laravel,git,figma&theme=dark" alt="Tech stack"/>
 
 <br/><br/>
 
@@ -50,11 +50,11 @@ Developer dari Indonesia. Sedang belajar JavaScript dan Rust.
 <table>
   <tr>
     <td width="50%" valign="top" align="left">
-      <a href="https://github.com/azbytex/Fotokan-PhotoBooth-Online"><img src="./assets/projects/fotokan-live.svg" width="100%" alt="Fotokan Photobooth Online"/></a>
+      <a href="https://github.com/azbytex/Fotokan-PhotoBooth-Online"><img src="./assets/projects/fotokan-booth.svg" width="100%" alt="Fotokan Photobooth Online"/></a>
       <p>Photobooth online: foto sendiri atau bareng teman dari perangkat berbeda, lalu unduh sebagai photo strip.</p>
     </td>
     <td width="50%" valign="top" align="left">
-      <a href="https://github.com/azbytex/project-xvoid"><img src="./assets/projects/project-xvoid-live.svg" width="100%" alt="project-xvoid"/></a>
+      <a href="https://github.com/azbytex/project-xvoid"><img src="./assets/projects/project-xvoid-hack.svg" width="100%" alt="project-xvoid"/></a>
       <p>Web hub resmi dan platform pusat untuk ekosistem X-Void.</p>
     </td>
   </tr>
