@@ -22,10 +22,12 @@ Frontend developer dari Indonesia. Sedang belajar JavaScript dan Flutter.
 
 <div align="center">
 
-<a href="https://github.com/azbytex/cherry-update"><img width="48%" align="top" src="https://github-readme-stats.vercel.app/api/pin/?username=azbytex&repo=cherry-update&description_lines_count=2&bg_color=0a0a0a&title_color=fafafa&text_color=a3a3a3&icon_color=fafafa&border_color=1f1f1f&border_radius=12" alt="cherry-update"/></a>
-<a href="https://github.com/azbytex/Fotokan-PhotoBooth-Online"><img width="48%" align="top" src="https://github-readme-stats.vercel.app/api/pin/?username=azbytex&repo=Fotokan-PhotoBooth-Online&description_lines_count=2&bg_color=0a0a0a&title_color=fafafa&text_color=a3a3a3&icon_color=fafafa&border_color=1f1f1f&border_radius=12" alt="Fotokan-PhotoBooth-Online"/></a>
-<a href="https://github.com/azbytex/project-xvoid"><img width="48%" align="top" src="https://github-readme-stats.vercel.app/api/pin/?username=azbytex&repo=project-xvoid&description_lines_count=2&bg_color=0a0a0a&title_color=fafafa&text_color=a3a3a3&icon_color=fafafa&border_color=1f1f1f&border_radius=12" alt="project-xvoid"/></a>
-<a href="https://github.com/azbytex/vision_app"><img width="48%" align="top" src="https://github-readme-stats.vercel.app/api/pin/?username=azbytex&repo=vision_app&description_lines_count=2&bg_color=0a0a0a&title_color=fafafa&text_color=a3a3a3&icon_color=fafafa&border_color=1f1f1f&border_radius=12" alt="vision_app"/></a>
+| Project | Deskripsi | Bahasa |
+| :-- | :-- | :-- |
+| [cherry-update](https://github.com/azbytex/cherry-update) | — | HTML |
+| [Fotokan-PhotoBooth-Online](https://github.com/azbytex/Fotokan-PhotoBooth-Online) | — | TypeScript |
+| [project-xvoid](https://github.com/azbytex/project-xvoid) | The official web hub and central platform for the X-Void ecosystem. | Python |
+| [vision_app](https://github.com/azbytex/vision_app) | Camera Tracking Automation | — |
 
 </div>
 
