@@ -22,12 +22,32 @@ Frontend developer dari Indonesia. Sedang belajar JavaScript dan Flutter.
 
 <div align="center">
 
-| Project | Deskripsi | Bahasa |
-| :-- | :-- | :-- |
-| [cherry-update](https://github.com/azbytex/cherry-update) | — | HTML |
-| [Fotokan-PhotoBooth-Online](https://github.com/azbytex/Fotokan-PhotoBooth-Online) | — | TypeScript |
-| [project-xvoid](https://github.com/azbytex/project-xvoid) | The official web hub and central platform for the X-Void ecosystem. | Python |
-| [vision_app](https://github.com/azbytex/vision_app) | Camera Tracking Automation | — |
+<table>
+  <tr>
+    <td width="50%" valign="top" align="left">
+      <h4><a href="https://github.com/gilngns/KeluhApp">KeluhApp</a></h4>
+      <p>Aplikasi curhat berbasis suara. Ceritakan keluhanmu 30–45 detik, lalu Nuvo (AI) membalas dengan sudut pandang baru dan langkah kecil berikutnya.</p>
+      <code>PWA</code> <code>Voice AI</code>
+    </td>
+    <td width="50%" valign="top" align="left">
+      <h4><a href="https://github.com/azbytex/slonest_frontend">Slonest</a></h4>
+      <p>PWA dua layar untuk ibu dan anak usia 6–12 tahun. Mengajak anak rehat dari layar dan menjelajahi dunia nyata.</p>
+      <code>PWA</code> <code>Socket.IO</code> <code>YOLOv8n</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="left">
+      <h4><a href="https://github.com/azbytex/Fotokan-PhotoBooth-Online">Fotokan Photobooth Online</a></h4>
+      <p>Photobooth online: foto sendiri atau bareng teman dari perangkat berbeda, lalu unduh hasilnya sebagai photo strip.</p>
+      <code>TypeScript</code>
+    </td>
+    <td width="50%" valign="top" align="left">
+      <h4><a href="https://github.com/azbytex/project-xvoid">project-xvoid</a></h4>
+      <p>Web hub resmi dan platform pusat untuk ekosistem X-Void.</p>
+      <code>Python</code>
+    </td>
+  </tr>
+</table>
 
 </div>
 
