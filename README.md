@@ -50,7 +50,7 @@ Developer dari Indonesia. Sedang belajar JavaScript dan Rust.
 <table>
   <tr>
     <td width="50%" valign="top" align="left">
-      <a href="https://github.com/azbytex/Fotokan-PhotoBooth-Online"><img src="./assets/projects/fotokan-booth.svg" width="100%" alt="Fotokan Photobooth Online"/></a>
+      <a href="https://github.com/azbytex/Fotokan-PhotoBooth-Online"><img src="./assets/projects/fotokan-duo.svg" width="100%" alt="Fotokan Photobooth Online"/></a>
       <p>Photobooth online: foto sendiri atau bareng teman dari perangkat berbeda, lalu unduh sebagai photo strip.</p>
     </td>
     <td width="50%" valign="top" align="left">

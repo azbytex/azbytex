@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="400" viewBox="0 0 880 400" role="img" aria-label="Fotokan">
+  <defs>
+    <radialGradient id="g" cx="78%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#ef4444" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#ef4444" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rg"><stop offset="0" stop-color="#ef4444" stop-opacity="0.35"/><stop offset="1" stop-color="#ef4444" stop-opacity="0"/></radialGradient>
+  </defs>
+  <style>.f1,.f2{animation:fa 5s ease-in-out infinite}@keyframes fa{0%,100%{transform:translateY(-6px)}50%{transform:translateY(6px)}}.fl{animation:fw 1s linear infinite}@keyframes fw{to{stroke-dashoffset:-14}}.fh{opacity:0;animation:fh 8s ease-out infinite}@keyframes fh{0%,19%{opacity:0}20%{opacity:.75}25%{opacity:0}32%{opacity:0}33%{opacity:.75}38%{opacity:0}45%{opacity:0}46%{opacity:.75}51%,100%{opacity:0}}.fr{transform-box:fill-box;transform-origin:center;animation:rv 8s ease-in-out infinite both}@keyframes rv{0%{opacity:0;transform:scale(.8)}6%{opacity:1;transform:scale(1.1)}10%{opacity:1;transform:scale(1)}78%{opacity:1;transform:scale(1)}92%,100%{opacity:0;transform:scale(.95)}}.gl{transform-box:fill-box;transform-origin:center;animation:gl 4s ease-in-out infinite}@keyframes gl{0%,100%{transform:scale(.85);opacity:.5}50%{transform:scale(1.1);opacity:1}}.st{animation:st 4s ease-in-out infinite both}@keyframes st{0%,100%{opacity:0}50%{opacity:1}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+  <rect x="1" y="1" width="878" height="398" rx="24" fill="#0a0a0a" stroke="#262626" stroke-width="2"/>
+  <rect x="1" y="1" width="878" height="398" rx="24" fill="url(#g)"/>
+<g transform="translate(56 84) scale(1.0)"><rect width="84" height="84" rx="20" fill="#ef4444"/><circle cx="27" cy="34" r="12.5" fill="#fff"/><circle cx="27" cy="34" r="3.2" fill="#ef4444"/><circle cx="27.00" cy="26.80" r="2.3" fill="#ef4444"/><circle cx="33.85" cy="31.78" r="2.3" fill="#ef4444"/><circle cx="31.23" cy="39.82" r="2.3" fill="#ef4444"/><circle cx="22.77" cy="39.82" r="2.3" fill="#ef4444"/><circle cx="20.15" cy="31.78" r="2.3" fill="#ef4444"/><circle cx="57" cy="34" r="12.5" fill="#fff"/><circle cx="57" cy="34" r="3.2" fill="#ef4444"/><circle cx="57.00" cy="26.80" r="2.3" fill="#ef4444"/><circle cx="63.85" cy="31.78" r="2.3" fill="#ef4444"/><circle cx="61.23" cy="39.82" r="2.3" fill="#ef4444"/><circle cx="52.77" cy="39.82" r="2.3" fill="#ef4444"/><circle cx="50.15" cy="31.78" r="2.3" fill="#ef4444"/><path d="M25 54 Q42 69 59 54" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/></g>
+  <text x="160" y="142" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="48" font-weight="700" fill="#fafafa">Fotokan</text>
+  <text x="56" y="222" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" fill="#b4b4b4">Photobooth online, bareng teman.</text>
+  <text x="56" y="330" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#f87171">TypeScript</text>
+  <circle class="gl" cx="705" cy="296" r="92" fill="url(#rg)"/>
+  <path class="fl" d="M622 192 C622 214 690 206 696 222" fill="none" stroke="#ef4444" stroke-width="4" stroke-dasharray="6 8" stroke-linecap="round"/>
+  <path class="fl" d="M788 192 C788 214 720 206 714 222" fill="none" stroke="#ffffff" stroke-width="4" stroke-dasharray="6 8" stroke-linecap="round"/>
+  <g class="f1" style="animation-delay:0s">
+    <rect x="572" y="40" width="100" height="150" rx="18" fill="#141414" stroke="#ef4444" stroke-width="4"/>
+    <rect x="608.0" y="50" width="28" height="6" rx="3" fill="#ef4444" fill-opacity="0.5"/>
+    <circle cx="622.0" cy="104" r="19" fill="#ffffff"/>
+    <path d="M591.0 154 Q622.0 118 653.0 154 Z" fill="#ffffff"/>
+    <circle cx="622.0" cy="172" r="8" fill="none" stroke="#ef4444" stroke-width="3"/>
+    <rect class="fh" x="578" y="62" width="88" height="98" rx="10" fill="#ffffff"/>
+  </g>
+  <g class="f2" style="animation-delay:-2.5s">
+    <rect x="738" y="40" width="100" height="150" rx="18" fill="#141414" stroke="#ffffff" stroke-width="4"/>
+    <rect x="774.0" y="50" width="28" height="6" rx="3" fill="#ffffff" fill-opacity="0.5"/>
+    <circle cx="788.0" cy="104" r="19" fill="#ef4444"/>
+    <path d="M757.0 154 Q788.0 118 819.0 154 Z" fill="#ef4444"/>
+    <circle cx="788.0" cy="172" r="8" fill="none" stroke="#ffffff" stroke-width="3"/>
+    <rect class="fh" x="744" y="62" width="88" height="98" rx="10" fill="#ffffff"/>
+  </g>
+  <g transform="translate(655 222)">
+    <rect x="0" y="0" width="100" height="154" rx="10" fill="#171717" stroke="#ffffff" stroke-width="3"/>
+      <g class="fr" style="animation-delay:1.7s"><rect x="8" y="8" width="84" height="42" rx="6" fill="#ffffff" fill-opacity="0.1"/><circle cx="32" cy="25.8" r="6.0" fill="#ef4444"/><path d="M22.6 42.8 Q32 29.1 41.4 42.8 Z" fill="#ef4444"/><circle cx="68" cy="25.8" r="6.0" fill="#ffffff"/><path d="M58.6 42.8 Q68 29.1 77.3 42.8 Z" fill="#ffffff"/></g>
+      <g class="fr" style="animation-delay:2.7s"><rect x="8" y="56" width="84" height="42" rx="6" fill="#ffffff" fill-opacity="0.1"/><circle cx="32" cy="73.8" r="6.0" fill="#ef4444"/><path d="M22.6 90.8 Q32 77.2 41.4 90.8 Z" fill="#ef4444"/><circle cx="68" cy="73.8" r="6.0" fill="#ffffff"/><path d="M58.6 90.8 Q68 77.2 77.3 90.8 Z" fill="#ffffff"/></g>
+      <g class="fr" style="animation-delay:3.7s"><rect x="8" y="104" width="84" height="42" rx="6" fill="#ffffff" fill-opacity="0.1"/><circle cx="32" cy="121.8" r="6.0" fill="#ef4444"/><path d="M22.6 138.8 Q32 125.2 41.4 138.8 Z" fill="#ef4444"/><circle cx="68" cy="121.8" r="6.0" fill="#ffffff"/><path d="M58.6 138.8 Q68 125.2 77.3 138.8 Z" fill="#ffffff"/></g>
+  </g>
+  <path class="st" style="animation-delay:0s" transform="translate(592 262) scale(1.4)" d="M0 -9 L2.5 -2.5 L9 0 L2.5 2.5 L0 9 L-2.5 2.5 L-9 0 L-2.5 -2.5 Z" fill="#ffffff"/>
+  <path class="st" style="animation-delay:0.6s" transform="translate(822 268) scale(1.1)" d="M0 -9 L2.5 -2.5 L9 0 L2.5 2.5 L0 9 L-2.5 2.5 L-9 0 L-2.5 -2.5 Z" fill="#ef4444"/>
+  <path class="st" style="animation-delay:1.2s" transform="translate(606 352) scale(1.0)" d="M0 -9 L2.5 -2.5 L9 0 L2.5 2.5 L0 9 L-2.5 2.5 L-9 0 L-2.5 -2.5 Z" fill="#ef4444"/>
+  <path class="st" style="animation-delay:1.8s" transform="translate(814 348) scale(1.5)" d="M0 -9 L2.5 -2.5 L9 0 L2.5 2.5 L0 9 L-2.5 2.5 L-9 0 L-2.5 -2.5 Z" fill="#ffffff"/>
+</svg>
